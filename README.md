@@ -24,7 +24,7 @@ The company wants to analyze website traffic and user engagement data to evaluat
 - Python  
 - Pandas, NumPy  
 - Matplotlib, Seaborn  
-- SQL (PostgreSQL / SQLite)  
+- SQL (PostgreSQL)  
 - Jupyter Notebook  
 - Power BI  
 
